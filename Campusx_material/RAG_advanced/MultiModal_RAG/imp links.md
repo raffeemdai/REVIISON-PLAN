@@ -1,5 +1,10 @@
 ## note from me
-in interview  if they ask alternatives 1.CLIP 2. Docling Hybrid Multimodal   3. Gemini Embedding
+in interview  if they ask alternatives approaches for multimodal rag 
+----
+
+1. CLIP
+2. Docling Hybrid Multimodal
+3. Gemini Embedding
 
 for CLIP refer  Krishnaik: https://www.youtube.com/watch?v=BV0YUeam4y8
 
@@ -8,6 +13,9 @@ for docling refer praveen reddy learnings
 ## comparison bench mark Rag Multimodal RAG
 
 https://medium.com/@vishwa.jith360/benchmarking-multimodal-rag-embeddings-and-techniques-31ad01fdec15
+https://github.com/Vishwa360/multimodal_embeddings_benchmark
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/8fc377ca-1110-4332-bb6b-1e46795b7ff3" />
+
 <img width="670" height="604" alt="image" src="https://github.com/user-attachments/assets/e1bcf68f-a89e-41e7-852c-810540296bc5" />
 <img width="500" height="220" alt="image" src="https://github.com/user-attachments/assets/6facd168-890c-4fe1-9914-be75a6dd3dcc" />
 
