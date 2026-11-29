@@ -5,6 +5,10 @@ https://raffeemdai.github.io/Advanced_RAG_LangChain_Docling_Study_Dashboard.html
 
 https://raffeemdai.github.io/Docling_Core_Multimodal_RAG_Dashboard.html
 
+https://raffeemdai.github.io/RAG_Metrics_Evaluation_Dashboard.html
+
+
+
 
 
 langgraph good blog:
