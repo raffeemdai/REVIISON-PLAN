@@ -9,3 +9,6 @@ https://github.com/manifoldailearning/python-for-agentic-ai-mlops-aiops-devops/b
 
 
 https://drive.google.com/file/d/1OOGVQ3EUQIvFZlQAUMA5JvH9qlHKi_9V/view 
+
+
+his website : https://manifoldailearning.com/services/agentic-ai-design-build-bootcamp?currency=USD#curriculum
