@@ -8,7 +8,9 @@ https://raffeemdai.github.io/Docling_Core_Multimodal_RAG_Dashboard.html
 https://raffeemdai.github.io/RAG_Metrics_Evaluation_Dashboard.html
 
 
+langchain and lnggrpah good  medium blog covers all topics basics:
 
+https://medium.com/@shubhamnagar234/document-loaders-in-langchain-load-text-pdfs-web-pages-and-csvs-part-10-dbeef0e9f26b
 
 
 langgraph good blog:
