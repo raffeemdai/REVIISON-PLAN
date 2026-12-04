@@ -4,6 +4,11 @@ https://blog.dailydoseofds.com/p/kv-vs-prefix-vs-prompt-vs-semantic
 
 https://medium.com/ai-engineering-simplified/4-llm-caches-every-ai-developer-needs-to-know-before-your-bill-explodes-d780b69e7f3b
 
+https://machinelearningmastery.com/the-complete-guide-to-inference-caching-in-llms/
+
+<img width="800" height="1000" alt="image" src="https://github.com/user-attachments/assets/3c45746e-db4c-4acf-9dbc-f35b9a1a3cee" />
+
+
 
 <img width="848" height="473" alt="image" src="https://github.com/user-attachments/assets/69db22c6-bff6-4736-81ad-3ee69de72809" />
 
