@@ -2,6 +2,10 @@
 
 https://blog.dailydoseofds.com/p/kv-vs-prefix-vs-prompt-vs-semantic
 <img width="848" height="473" alt="image" src="https://github.com/user-attachments/assets/69db22c6-bff6-4736-81ad-3ee69de72809" />
+
+
+
+## Putting the four side by side
 <img width="848" height="411" alt="image" src="https://github.com/user-attachments/assets/62b4afff-7708-4516-8617-e84bbb726ea8" />
 
 
