@@ -2,15 +2,7 @@
 
 [![Newsletter Logo](https://media.licdn.com/dms/image/v2/D4D12AQHILTA8Oz8K9Q/series-logo_image-shrink_100_100/series-logo_image-shrink_100_100/0/1693838663726?e=1798070400&v=beta&t=gH62IXslbvKYFSf4_IK3upA65jBtCDOnSuhmhQWY89Y)](/newsletters/future-of-technology-6980020639659122688/)
 
-[
 
-Future of Technology
-
-](/newsletters/future-of-technology-6980020639659122688/)
-
-2,178 subscribers
-
-Subscribe
 
 ![](https://media.licdn.com/dms/image/v2/D5612AQGMGWufwa4OJQ/article-cover_image-shrink_720_1280/B56ZwiMAL4JYAI-/0/1770100107111?e=1798070400&v=beta&t=Ogte7lPNd7uZPRYOiMei_jJ5dkJuYF-mqxXsfMYRdus)
 
@@ -18,9 +10,7 @@ Subscribe
 
 [
 
-![Vikas Sharma](https://media.licdn.com/dms/image/v2/D5603AQHlVPwtuGG16Q/profile-displayphoto-scale_100_100/B56aIdyybrKYAY-/0/1795796185199?e=1798070400&v=beta&t=KQl46TySGspB6CpkcRiQRJ-rsJRNHGM-IEosU3LLWJ0)
 
-](/in/vikas-sharma005/)
 
 [
 
