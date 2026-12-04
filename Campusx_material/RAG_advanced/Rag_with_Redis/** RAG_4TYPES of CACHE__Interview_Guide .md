@@ -1,5 +1,10 @@
 # RAG Caching — Production & Interview Guide
 
+https://blog.dailydoseofds.com/p/kv-vs-prefix-vs-prompt-vs-semantic
+<img width="848" height="473" alt="image" src="https://github.com/user-attachments/assets/69db22c6-bff6-4736-81ad-3ee69de72809" />
+<img width="848" height="411" alt="image" src="https://github.com/user-attachments/assets/62b4afff-7708-4516-8617-e84bbb726ea8" />
+
+
 ## Story-first explanation, architecture, practical patterns, and interview answers
 
 > **Goal:** Explain prompt caching and semantic caching in simple language, understand all four types (KV, prefix, prompt, and semantic) and where each fits in a production RAG system, and confidently discuss cache hits, misses, TTL, invalidation, Redis, and trade-offs.
