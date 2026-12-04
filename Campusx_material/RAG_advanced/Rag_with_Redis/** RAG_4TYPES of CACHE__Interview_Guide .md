@@ -8,6 +8,16 @@ https://machinelearningmastery.com/the-complete-guide-to-inference-caching-in-ll
 
 <img width="800" height="1000" alt="image" src="https://github.com/user-attachments/assets/3c45746e-db4c-4acf-9dbc-f35b9a1a3cee" />
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/88614253-4bde-4e61-9190-dd84714fa2a3" />
+
+
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/02a07af3-6dcb-4dbd-a511-b23874a0c61c" />
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/09fedab9-f4ae-4c8e-a22d-d2e50155e07d" />
+
 
 
 <img width="848" height="473" alt="image" src="https://github.com/user-attachments/assets/69db22c6-bff6-4736-81ad-3ee69de72809" />
