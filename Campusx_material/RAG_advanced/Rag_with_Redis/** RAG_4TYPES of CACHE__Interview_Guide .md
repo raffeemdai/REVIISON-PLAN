@@ -1,6 +1,10 @@
 # RAG Caching — Production & Interview Guide
 
 https://blog.dailydoseofds.com/p/kv-vs-prefix-vs-prompt-vs-semantic
+
+https://medium.com/ai-engineering-simplified/4-llm-caches-every-ai-developer-needs-to-know-before-your-bill-explodes-d780b69e7f3b
+
+
 <img width="848" height="473" alt="image" src="https://github.com/user-attachments/assets/69db22c6-bff6-4736-81ad-3ee69de72809" />
 
 
