@@ -2,6 +2,10 @@
 
 https://blog.dailydoseofds.com/p/kv-vs-prefix-vs-prompt-vs-semantic
 
+###below is good for  sematic with python code 
+
+https://www.linkedin.com/pulse/semantic-caching-missing-layer-high-performance-llm-systems-sharma-jurzc/        
+
 https://medium.com/ai-engineering-simplified/4-llm-caches-every-ai-developer-needs-to-know-before-your-bill-explodes-d780b69e7f3b
 
 https://machinelearningmastery.com/the-complete-guide-to-inference-caching-in-llms/
