@@ -4,6 +4,7 @@
 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/6e239ef2-e9e3-4f50-bdbc-589e506313aa" />
 <img width="1448" height="720" alt="image" src="https://github.com/user-attachments/assets/dfc13b06-4493-48bc-857a-c2e088f7643a" />
 <img width="1467" height="631" alt="image" src="https://github.com/user-attachments/assets/2f1c4cba-82ad-4d3b-a6b8-f4ac23b5bc36" />
+<img width="1390" height="553" alt="image" src="https://github.com/user-attachments/assets/b512fdf0-457e-4329-93cf-6bbd58f330f8" />
 
 
 # Claude Code – Understanding CLAUDE.md Files and Their Scope
