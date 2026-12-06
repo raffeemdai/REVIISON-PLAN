@@ -151,3 +151,368 @@ This helps Claude understand the correct context and follow the right developmen
 - 🟢 Use nested files when individual modules need specialized guidance.
 
 **Key takeaway:** Organize CLAUDE.md files by scope so Claude receives the right instructions for the right project or module.
+
+
+# Claude Code – Skills, Hooks, and MCPs
+
+## 🎯 1. What Are Skills? (The Recipe Analogy)
+
+**Simple definition:**
+
+Skills are reusable, step-by-step instructions that teach Claude how to perform a particular task consistently.
+
+Think of an LLM as the **brain** of an AI agent. It can understand questions, reason, and make decisions.
+
+But to perform tasks in a consistent way, it needs instructions and tools.
+
+- 🧠 **LLM (Brain):** Thinks, understands, and makes decisions.
+- 🟢 **Skills (Recipe):** Tell the agent how to perform a particular workflow.
+- 🟠 **Hooks (Guardrails):** Automatically enforce rules and restrictions.
+- 🔵 **MCP (Connections):** Connect the agent to external tools and services.
+
+### 🍳 The Recipe Analogy
+
+Imagine your grandmother has a special recipe for making a dish.
+
+She gives your mother the exact instructions:
+
+1. Which ingredients to use.
+2. How much quantity to add.
+3. Which steps to follow.
+4. How long to cook.
+5. When the dish is ready.
+
+If your mother follows the same recipe every time, she can produce a consistent result.
+
+**Skills work in the same way.**
+
+Instead of asking Claude to figure out everything by itself, you provide a documented recipe containing exact steps, rules, and expected results.
+
+<text color="success" weight="semibold">Key idea: Skills reduce guessing and help Claude follow a repeatable workflow.</text>
+
+### 💡 Real-Time Examples
+
+You can create skills for repetitive development tasks:
+
+- `/frontend-design` – Follow your standard frontend design workflow.
+- `/ppt-maker` – Create presentations using your preferred structure.
+- `/init` – Initialize a project using predefined instructions.
+
+Instead of explaining the complete process every time, you can reuse the skill.
+
+---
+
+## 📁 2. Skills Directory and File Structure
+
+You can create your own skills inside your Claude Code project.
+
+### Example folder structure
+
+```text
+my-ai-project/
+│
+└── .claude/
+    │
+    └── skills/
+        │
+        ├── frontend-design/
+        │   ├── SKILL.md
+        │   └── references/
+        │       ├── design-guide.md
+        │       └── sample-output.md
+        │
+        ├── ppt-maker/
+        │   ├── SKILL.md
+        │   └── references/
+        │       └── presentation-template.md
+        │
+        └── rag-development/
+            └── SKILL.md
+```
+
+### 🔹 What does each file do?
+
+**1. `.claude/skills/`**
+
+- Main directory where you organize your project skills.
+- Each skill gets its own folder.
+- You can create multiple skills for different workflows.
+
+**2. `SKILL.md`**
+
+- Main instruction file for the skill.
+- Contains the workflow and step-by-step instructions.
+- Explains what Claude should do and how it should do it.
+
+**3. `references/` (Optional)**
+
+- Stores additional reference documents.
+- Can contain sample outputs, templates, coding standards, and reference scripts.
+- Helps Claude understand the expected output.
+
+### 📝 Mandatory Skill Metadata
+
+A skill definition includes two important fields:
+
+- 🟠 **name:** Name of the skill.
+- 🟠 **description:** Explains what the skill does and when Claude should use it.
+
+Example:
+
+```yaml
+---
+name: frontend-design
+description: Create responsive frontend pages using reusable components and consistent design standards.
+---
+
+# Frontend Design Skill
+
+## Instructions
+
+1. Understand the user's requirements.
+2. Review the existing project structure.
+3. Follow the project's design conventions.
+4. Build reusable components.
+5. Make the page responsive.
+6. Test the implementation.
+7. Report the completed changes.
+```
+
+<text color="success" weight="semibold">Remember: The name identifies the skill, while the description helps Claude understand when the skill is relevant.</text>
+
+### 🌍 Global vs Project-Level Skills
+
+You can organize skills in two locations:
+
+| Location | Scope | Purpose |
+|---|---|---|
+| `.claude/skills/` | Current project | Skills designed for a particular project |
+| `~/.claude/skills/` | All projects | Personal skills that can be reused across projects |
+
+**Example:**
+
+- Project skill: A RAG development workflow specific to your enterprise RAG application.
+- Global skill: A Python code review workflow that you want to reuse in every project.
+
+---
+
+## 🧠 3. How Claude Code Loads Skills and Saves Tokens
+
+One important concept is that Claude Code does not need to load the complete content of every skill into its context at startup.
+
+### How does it work?
+
+**Step 1 – Skill Discovery**
+
+Claude Code discovers the available skills and their descriptions.
+
+**Step 2 – Description Reading**
+
+It uses the skill name and description to understand what each skill is designed to do.
+
+**Step 3 – User Prompt**
+
+You give Claude a request.
+
+Example:
+
+"Create a responsive frontend dashboard for my RAG application."
+
+**Step 4 – Skill Selection**
+
+Claude checks whether an available skill is relevant to the request.
+
+**Step 5 – Skill Loading**
+
+When a relevant skill is selected, Claude loads its detailed instructions.
+
+**Step 6 – Workflow Execution**
+
+Claude follows the instructions and performs the task.
+
+### 🔄 Simple Workflow Diagram
+
+```text
+       Available Skills
+              |
+              v
+     Read Skill Descriptions
+              |
+              v
+       User Gives Prompt
+              |
+              v
+    Is a Skill Relevant?
+              |
+              v
+      Select Relevant Skill
+              |
+              v
+       Load SKILL.md
+              |
+              v
+     Follow Instructions
+              |
+              v
+        Execute Task
+```
+
+### 💡 Why is this useful?
+
+- 🟢 Avoids loading every complete skill unnecessarily.
+- 🟢 Helps manage context and token usage.
+- 🟢 Loads detailed instructions when they are needed.
+- 🟢 Makes workflows reusable across different tasks.
+
+**Remember:** Skill descriptions help Claude identify relevant skills. The detailed instructions are loaded when the skill is used.
+
+---
+
+## ⚖️ 4. Difference Between Prompts, Skills, Hooks, and MCPs
+
+This is an important interview topic.
+
+All four concepts help an AI agent perform tasks, but they have different responsibilities.
+
+### A. Prompt – What do you want Claude to do?
+
+A prompt is the instruction or request you give to Claude.
+
+**Example:**
+
+"Build a login page using React and Tailwind CSS."
+
+Claude understands your request and generates the implementation.
+
+**Problem:** If you have many requirements, you may need to explain the same instructions repeatedly.
+
+### B. Skills – How should Claude perform the task?
+
+Skills provide reusable, detailed instructions for completing a workflow.
+
+**Example:**
+
+A frontend skill can instruct Claude to:
+
+1. Review the existing project.
+2. Understand the design requirements.
+3. Use reusable React components.
+4. Follow coding standards.
+5. Implement responsive layouts.
+6. Run tests.
+7. Review the final implementation.
+
+**Purpose:** Make repetitive tasks consistent and structured.
+
+### C. Hooks – When should an automatic action happen?
+
+Hooks are automated actions triggered by specific events during Claude Code's execution.
+
+They help enforce rules and automate checks.
+
+**Examples:**
+
+- 🔴 Block modifications to protected `.env` files.
+- 🟠 Run formatting checks after file changes.
+- 🟢 Execute tests after code modifications.
+- 🔵 Log specific file-editing activities.
+
+**Purpose:** Automate guardrails and actions without relying only on Claude to remember instructions.
+
+### D. MCP – How can Claude connect to external systems?
+
+MCP stands for **Model Context Protocol**.
+
+It provides a standardized way for AI applications to connect to external tools and data sources.
+
+**Examples:**
+
+- 🔵 Database – Read or query database information.
+- 🔵 Slack – Access messages and channels.
+- 🔵 Gmail – Work with emails.
+- 🔵 Google Calendar – Access calendar information.
+
+**Purpose:** Give the agent access to external tools, services, and data.
+
+---
+
+## 📊 5. Prompts vs Skills vs Hooks vs MCPs – Comparison
+
+| Concept | Main responsibility | Simple explanation |
+|---|---|---|
+| Prompt | Request | What should Claude do? |
+| Skills | Workflow | How should Claude do it? |
+| Hooks | Automation | When should an automatic action happen? |
+| MCP | Connectivity | Which external tools can Claude access? |
+
+### 🧠 Easy Memory Trick
+
+- 🟣 **Prompt = Ask**
+- 🟢 **Skill = Follow a recipe**
+- 🔴 **Hook = Enforce a rule**
+- 🔵 **MCP = Connect to a tool**
+
+---
+
+## 🚀 6. Real-Time Enterprise RAG Project Example
+
+Suppose you are building an enterprise RAG application using:
+
+- Python
+- FastAPI
+- LangChain
+- Vector Database
+- LLM
+
+You can use all four concepts together.
+
+| Concept | Example in RAG application |
+|---|---|
+| Prompt | "Build a document ingestion pipeline." |
+| Skill | Follow the predefined workflow for document loading, chunking, embedding, and indexing. |
+| Hook | Run Python formatting and tests after code changes. |
+| MCP | Connect to a database or external document management system. |
+
+### How they work together
+
+1. **Prompt:** You ask Claude to build a document ingestion pipeline.
+2. **Skill:** Claude follows your predefined RAG development workflow.
+3. **MCP:** Claude accesses the required external systems and tools.
+4. **Hooks:** Automated checks run when configured events occur.
+
+**Result:** You get a more structured development workflow with reusable instructions, external integrations, and automated checks.
+
+---
+
+## 🎤 7. Interview Answer
+
+"Skills in Claude Code are reusable instructions that define how an AI agent should perform a particular task.
+
+I think of skills as recipes. Just like a cooking recipe contains ingredients and step-by-step instructions, a skill contains detailed instructions, rules, and expected outputs for a repetitive development workflow.
+
+For example, I can create a RAG development skill that guides Claude through document loading, chunking, embedding generation, vector database indexing, and retrieval implementation.
+
+The main advantage is that I don't need to explain the complete workflow every time. Claude can reuse the predefined instructions.
+
+Skills are different from hooks and MCPs. Skills define workflows, hooks automate actions and enforce guardrails, and MCP connects Claude to external tools and services."
+
+---
+
+## 🔴 8. Important Interview Points – Quick Revision
+
+- 🟢 Skills are reusable workflow instructions.
+- 🟢 The recipe analogy explains why skills improve consistency.
+- 🟢 `SKILL.md` contains the main skill instructions.
+- 🟢 `name` and `description` are required metadata fields.
+- 🟢 `references/` is optional and stores supporting materials.
+- 🟢 Project skills live under `.claude/skills/`.
+- 🟢 Personal global skills live under `~/.claude/skills/`.
+- 🟢 Skill descriptions help Claude identify relevant skills.
+- 🔴 Skills do not replace prompts; they complement them.
+- 🔴 Hooks and MCPs have different responsibilities.
+
+### Final Memory Trick
+
+**Prompt asks → Skill guides → MCP connects → Hook enforces.**
+
+This is the easiest way to remember the four concepts during a GenAI or Agentic AI interview.
