@@ -296,6 +296,10 @@ RAG Fusion generates multiple query variations and fuses multiple ranked lists. 
 
 # 3. Corrective RAG (CRAG)
 
+<img width="2530" height="932" alt="image" src="https://github.com/user-attachments/assets/5e576605-1f43-4ed7-9bd4-c730b260be9b" />
+<img width="1495" height="775" alt="Screenshot 2026-12-06 222558" src="https://github.com/user-attachments/assets/cb4eea00-0b4f-4734-b660-f9e49ac85525" />
+<img width="1535" height="720" alt="Screenshot 2026-12-06 222914" src="https://github.com/user-attachments/assets/2b490e27-31bd-434b-be08-1d827cb6e6b0" />
+
 ## The story
 
 An employee asks:
