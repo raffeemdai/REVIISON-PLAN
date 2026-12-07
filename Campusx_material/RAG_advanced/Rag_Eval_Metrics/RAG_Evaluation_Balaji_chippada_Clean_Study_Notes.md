@@ -1,5 +1,8 @@
 # RAG Evaluation — Clean Study Notes
 
+
+refer  :  https://www.youtube.com/watch?v=n4d0i3meSxU
+
 > **Purpose:** Interview-ready and revision-friendly notes prepared from the English translation of the Telugu transcript. The structure is reorganized for learning; the concepts, examples, and emphasis remain based on the source transcript.
 
 ---
