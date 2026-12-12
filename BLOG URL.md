@@ -1,4 +1,8 @@
 
+quality though class details:
+
+https://raffeemdai.github.io/Quality_thought_class_schedule.html
+
 ### my blog :
 
 https://raffeemdai.github.io/Advanced_RAG_LangChain_Docling_Study_Dashboard.html
