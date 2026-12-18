@@ -1,4 +1,5 @@
 # RAG Caching — Production & Interview Guide
+<img width="2085" height="1199" alt="image" src="https://github.com/user-attachments/assets/1a988a74-0cbd-4e6c-8c20-94699a7bc539" />
 
 ## Story-first explanation, architecture, practical patterns, and interview answers
 
