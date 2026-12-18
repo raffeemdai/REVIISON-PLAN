@@ -1,6 +1,8 @@
 
 ### ⭐ ⭐ best udemy video for RAG with redis realtime project end to end 3 hours :
 
+<img width="2085" height="1199" alt="image" src="https://github.com/user-attachments/assets/ee5ea3e0-df9d-418a-a1d7-c24e3a6900dc" />
+
 https://capgemini.udemy.com/course/hands-on-rag-with-langchain-build-real-world-projects/learn/lecture/51286027#overview
 
 ----
