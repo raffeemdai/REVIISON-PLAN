@@ -2,7 +2,8 @@
 
 https://blog.dailydoseofds.com/p/kv-vs-prefix-vs-prompt-vs-semantic
 
-###below is good for  sematic with python code 
+### below is good for  sematic with python code 
+<img width="2085" height="1199" alt="image" src="https://github.com/user-attachments/assets/bbba7d62-0119-44e9-b75c-2c1e98e6a373" />
 
 https://www.linkedin.com/pulse/semantic-caching-missing-layer-high-performance-llm-systems-sharma-jurzc/        
 
